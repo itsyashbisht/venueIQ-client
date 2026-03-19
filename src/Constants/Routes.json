@@ -1,0 +1,6 @@
+{
+  "PLAN": {
+    "CREATE": "/api/v1/plan/create",
+    "HISTORY": "/api/v1/plan/history"
+  }
+}

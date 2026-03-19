@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+*************COLORS****************
+PRIMARY BG   - #FFFFFF
+SURFACE      - #F9FAFB  (gray-50)
+CARD         - #FFFFFF
+BORDER       - #E5E7EB  (gray-200)
+TEXT PRIMARY - #111827  (gray-900)
+TEXT MUTED   - #6B7280  (gray-500)
+BRAND        - #166534  (green-800)  matches Donezo dark green
+BRAND MID    - #16a34a  (green-600)
+BRAND LIGHT  - #dcfce7  (green-100)
+
+***************FONT******************
+DM Sans — same as Donezo
+
+***************FONT SIZES**********
+24 20 16 14 12
+
+***************FONT-WEIGHT*********
+BOLD (700)
+SEMIBOLD (600)
+MEDIUM (500)
+REGULAR (400)
+*/
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+  }
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* CUSTOM SCROLLBAR */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
